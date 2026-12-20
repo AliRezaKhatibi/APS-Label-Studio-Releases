@@ -11,12 +11,13 @@
 Developed by **XVARNA** &nbsp;·&nbsp; Windows desktop
 
 ![Platform](https://img.shields.io/badge/Windows-x64-167b86?style=flat-square&logo=windows)
-![Release status](https://img.shields.io/badge/Beta_8-In_preparation-d6a343?style=flat-square)
+![Release status](https://img.shields.io/badge/Beta_8-Published_pre--release-107c75?style=flat-square)
 ![Inference](https://img.shields.io/badge/Inference-CPU_first-107c75?style=flat-square)
 ![Processing](https://img.shields.io/badge/Processing-Local-24675e?style=flat-square)
 ![Languages](https://img.shields.io/badge/UI-English_%7C_Persian-66599b?style=flat-square)
 
-[**Releases**](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases/releases) &nbsp;·&nbsp;
+[**Download Beta 8**](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases/releases/download/v2.0.0-beta.8/APS-Label-Studio-2.0.0-beta.8-CPU-Setup.exe) &nbsp;·&nbsp;
+[**Release notes**](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases/releases/tag/v2.0.0-beta.8) &nbsp;·&nbsp;
 [**Features**](#features) &nbsp;·&nbsp;
 [**Screenshots**](#workspace-gallery) &nbsp;·&nbsp;
 [**Use cases**](#use-cases) &nbsp;·&nbsp;
@@ -30,7 +31,15 @@ Developed by **XVARNA** &nbsp;·&nbsp; Windows desktop
 </div>
 
 > [!IMPORTANT]
-> **First public Windows installer: in preparation.** Version 2.0.0-beta.8 is a development candidate; the CPU installer is being built and must pass native Windows installation and runtime checks before publication. No installer is offered here yet. This repository is the official public distribution and documentation hub, not the private development source.
+> **First public Windows beta is available!** The owner reports successful local installation and functional testing. This is a pre-release; broader independent clean-system validation and benchmarks are pending. This repository is the official distribution and documentation hub, not the private development source.
+
+<div align="center">
+
+<a href="https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases/releases/download/v2.0.0-beta.8/APS-Label-Studio-2.0.0-beta.8-CPU-Setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD-CPU_Setup_%E2%80%A2_268.7_MiB-107c75?style=for-the-badge&logo=windows" alt="Download Windows x64 CPU Setup"></a>
+
+[SHA-256 checksum](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases/releases/download/v2.0.0-beta.8/APS-Label-Studio-2.0.0-beta.8-CPU-Setup.exe.sha256) · [Release notes](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases/releases/tag/v2.0.0-beta.8) · [Installation guide](docs/QUICKSTART.md)
+
+</div>
 
 ## From media to a usable dataset
 
@@ -67,11 +76,11 @@ flowchart LR
 | **Evaluation Lab** | Compare detector predictions with approved reference annotations using precision, recall, F1, AP50, and AP50:95; inspect false positives and false negatives. |
 | **Local desktop experience** | Use the modern Tauri workspace with English/Persian UI, theme options, a shortcut guide, and a local processing engine. |
 
-These describe the development candidate, not a guarantee of native Windows release acceptance. Availability depends on the selected media, model, project state, and export mode.
+These describe the Beta 8 pre-release; broader independent native Windows acceptance is pending. Availability depends on the selected media, model, project state, and export mode.
 
 ## Workspace gallery
 
-The images below are **real English-language development screenshots**, not generated mockups. They show earlier Beta 4, Beta 5.1, and Beta 5.2 interfaces on test projects. The final Beta 8 installer may differ. The older development screenshots include a Classic workspace entry that is not planned for the public CPU package.
+The images below are **real English-language development screenshots**, not generated mockups. They show earlier Beta 4, Beta 5.1, and Beta 5.2 interfaces on test projects. The released Beta 8 interface may differ. The older development screenshots include a Classic workspace entry that is excluded from the public CPU package.
 
 <table>
 <tr>
@@ -120,7 +129,7 @@ The images below are **real English-language development screenshots**, not gene
 
 The bundled models focus on **Person** and **Vehicle** detection. Suitability and performance for a dataset depend on its content, model configuration, and independent validation. No accuracy or throughput guarantee is made.
 
-## What's new in the Beta 8 candidate?
+## What's new in Beta 8?
 
 - An improved project center with recent projects and an internal media browser.
 - Frame-level editing after AI inference, with automatic draft saving and recovery history.
@@ -148,22 +157,28 @@ flowchart TB
 
 | Package | Status | Intended contents |
 | :--- | :--- | :--- |
-| **CPU Setup (Windows x64)** | In preparation | Modern desktop UI, CPU processing engine, protected built-in model packages |
+| **CPU Setup (Windows x64)** | [Published pre-release](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases/releases/tag/v2.0.0-beta.8) · 268.7 MiB | Modern desktop UI, CPU processing engine, protected built-in model packages |
 | **GPU Patch** | Planned; not yet released | Optional acceleration engine matched to the installed release and hardware |
-| **ONNX support** | Deferred for the Python 3.15 CPU candidate | Optional additional model-format support, subject to runtime compatibility |
+| **ONNX support** | Not included in this Python 3.15 CPU pre-release | Optional additional model-format support, subject to runtime compatibility |
 
-The base installer is designed to avoid shipping CUDA, the Classic UI, or separate development runtimes. The compact installer targets Windows systems with Microsoft WebView2 Evergreen x64 available; an offline WebView2-inclusive build is an optional larger distribution. Native installer validation and exact package size are pending.
+The base installer is designed to avoid shipping CUDA, the Classic UI, or separate development runtimes. The compact installer targets Windows systems with Microsoft WebView2 Evergreen x64 available; an offline WebView2-inclusive build is an optional larger distribution. The published installer is 281,753,322 bytes (268.7 MiB), about 70.5% smaller than its uncompressed build data. Owner-reported native installation and functional testing passed; broader independent clean-system validation is pending.
 
 The built-in model packages are encrypted for distribution. Local decryption is required for inference; protection helps deter casual copying but cannot make client-side weights immune to reverse engineering. Project data is intended to remain local during normal annotation and inference.
 
 ## Download and installation
 
-1. Visit the [Releases page](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases/releases).
-2. When a tested CPU setup is published, download its installer and corresponding SHA-256 checksum.
+1. Visit the [Beta 8 release](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases/releases/tag/v2.0.0-beta.8).
+2. Download the [Windows CPU installer](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases/releases/download/v2.0.0-beta.8/APS-Label-Studio-2.0.0-beta.8-CPU-Setup.exe) and its corresponding [SHA-256 checksum](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases/releases/download/v2.0.0-beta.8/APS-Label-Studio-2.0.0-beta.8-CPU-Setup.exe.sha256).
 3. Verify the checksum, ensure the required WebView2 runtime is installed, and run Setup.
 4. Launch APS, create a project, import media, choose an annotation workflow, review, and export.
 
-**There is no public installer available yet.** The expected first asset is an APS Label Studio Beta 8 CPU Setup executable; no download link is provided until the actual artifact exists. See [release and integrity guidance](docs/QUICKSTART.md#installation-after-release).
+**Published installer SHA-256:**
+
+```text
+dadf9357992a6c8b1c6de3bdeeafeb943f00e2fa5353e92ed1eba47d470e89c7
+```
+
+See [installation and integrity guidance](docs/QUICKSTART.md#installation-after-release).
 
 ## Feedback
 
